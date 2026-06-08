@@ -1,0 +1,8 @@
+stack,1
+linked list,2
+queue,1
+tree,3
+double linked list,2
+hashmap,1
+
+

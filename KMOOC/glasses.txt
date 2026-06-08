@@ -1,0 +1,13 @@
+4
+light blue
+0.3
+0
+dark red
+0.5
+1
+transparent
+0.25
+0
+frosted white
+0.4
+2

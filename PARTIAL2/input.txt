@@ -1,0 +1,8 @@
+toltott arde leves,5
+dupla sajtburger,4
+shaorma,5
+sonkas gombas pizza,4
+steak,5
+
+
+
